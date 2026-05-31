@@ -1,0 +1,100 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: white;
+  font-family: sans-serif;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+}
+.boss{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3vh;
+  padding: 4vh;
+}
+.main-box{
+  height: 43vh;
+  width: 47vh;
+  background-color: rgb(241, 185, 196);
+  border-radius: 4vh;
+}
+.header{
+  padding: 2vh;
+}
+.header-1{
+  display: flex;
+  justify-content: space-between;
+}
+.header-1 img{
+  height: 6vh;
+  width: 6vh;
+  border-radius: 50%;
+  border: 0.2vh solid black;
+}
+.header button{
+  width: 10vh;
+  height: 4vh;
+  color: black;
+  border-radius: 1vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5vh;
+}
+.middle{
+  padding: 2vh;
+}
+.middle-1{
+  display: flex;
+  gap: 0.6vh;
+  align-items: center;
+}
+.middle-1 h4{
+  font-size: 1.5vh;
+  font-weight: 100;
+}
+.middle-1 h3{
+  color: black;
+  font-size: 3.2vh;
+  font-weight: 300;
+}
+h1{
+  font-size: 4vh;
+  color: black;
+}
+.middle-2{
+  margin-top: 1vh;
+  display: flex;
+  gap: 1vh;
+}
+.middle-2 button{
+  padding: 0.3vh 1vh;
+  background-color: rgba(255, 228, 196, 0.705);
+  color: black;
+  border: none;
+  border-radius: 1vh;
+}
+.futtar{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2vh;
+  border-top: 1px solid black;
+  margin: 8vh 2vh;
+}
+.start h4{
+  color: black;
+}
+.start h5{
+  font-size: 1.3vh;
+}
+.futtar button{
+  padding: 0.5vh 1vh;
+  color: white;
+  border: none;
+  border-radius: 1vh;
+  background-color: rgb(84, 74, 74);
+}
